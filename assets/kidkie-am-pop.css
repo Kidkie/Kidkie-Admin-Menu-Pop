@@ -1,0 +1,92 @@
+/* eslint-disable prettier/prettier */
+/* stylelint-disable */
+#wpadminbar-am-pop {
+  direction: ltr;
+  color: #ccc;
+  height: 32px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-width: 600px;
+  z-index: 99999;
+}
+#wpadminbar-am-pop #wpadminbar {
+  position: static;
+}
+#wpadminbar-am-pop .wpadminbar_ampop_tools {
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  float: left;
+  background: #222;
+}
+html.kidkie-ampop {
+  margin-top: 0 !important;
+}
+html.kidkie-ampop #wpadminbar.ampop-active {
+  background-color: red;
+  top: -32px !important;
+}
+html.kidkie-ampop #wpadminbar.ampop-active #wp-toolbar {
+  height: 0 !important;
+  overflow: hidden;
+}
+html.kidkie-ampop #wpadminbar .kidkie-ampop-trigger {
+  text-align: center;
+  width: 60px !important;
+  height: 30px !important;
+  background-color: black;
+  position: absolute !important;
+  left: 0;
+  bottom: -30px;
+}
+html.kidkie-ampop #wpadminbar.ampop-active .kidkie-ampop-trigger {
+  opacity: 0.2;
+}
+html.kidkie-ampop #wpadminbar .kidkie-ampop-trigger button {
+  border: none;
+  background-color: transparent;
+}
+html.kidkie-ampop #wpadminbar .kidkie-ampop-trigger button:hover {
+  opacity: 1;
+  background-color: transparent;
+}
+html.kidkie-ampop #wpadminbar .kidkie-ampop-trigger button::before {
+  display: inline-block;
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 10px 10px 10px;
+  border-color: transparent transparent white transparent;
+}
+html.kidkie-ampop
+  #wpadminbar.ampop-active
+  .kidkie-ampop-trigger
+  button::before {
+  display: inline-block;
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 10px 0 10px;
+  border-color: white transparent transparent transparent;
+}
+.ampop-inactive {
+  width: 0 !important;
+  min-width: 0 !important;
+}
+.ampop-inactive .wpadminbar_ampop_tools {
+  background: transparent !important;
+}
+html.kidkie-ampop .sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+/* stylelint-enable */
